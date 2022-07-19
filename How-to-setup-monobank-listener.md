@@ -16,7 +16,7 @@ Verify it using your mono application then copy your token.
 
 2. **Send an HTTP post request to Monobank API**
 
-Go to https://reqbin.com/ paste https://api.monobank.ua/personal/webhook to URL input, add HTTP body in **Content** tab:
+Go to https://reqbin.com/ paste https://api.monobank.ua/personal/webhook to URL input (HTTP method must be POST), add HTTP body in **Content** tab:
 
 `{
     "webHookUrl": "https://fintracker-app.herokuapp.com/api/Transaction/monobank/{your_fintrackerapp_user_id}?cid=bnzg5iJfSFj5iUtds8WVdGu37TTRFxJu"
